@@ -1,0 +1,24 @@
+data:
+  raw_data_path: "data/raw/travel_data.csv"
+  processed_path: "data/processed"
+  
+models:
+  save_path: "models"
+  tourist_flow_model: "tourist_flow_model.pkl"
+  budget_model: "budget_model.pkl"
+  preprocessor: "preprocessor.pkl"
+
+training:
+  test_size: 0.2
+  random_state: 42
+  n_estimators: 100
+
+features:
+  numerical: ['Visitors', 'Rating', 'Revenue']
+  categorical: ['Country', 'Category', 'Accommodation_Available']
+  target_flow: 'Visitors'
+  target_budget: 'Revenue'
+
+prediction:
+  default_seasonality: 1.0
+  default_accommodation_quality: 3
